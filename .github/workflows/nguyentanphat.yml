@@ -1,0 +1,4 @@
+name: Thử nghiệm CICD
+on: 
+  push: 
+    branches: ["main"]
